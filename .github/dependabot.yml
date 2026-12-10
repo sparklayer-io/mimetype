@@ -13,3 +13,14 @@ updates:
         patterns:
           - "*"
 
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-deps:
+        update-types:
+          - "minor"
+          - "patch"
+    cooldown:
+      default-days: 7
